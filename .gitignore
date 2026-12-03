@@ -1,0 +1,34 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Credentials and sensitive configuration
+.env
+*.pem
+*.key
+*.rdp
+*.ovpn
+*.pcap
+*.pcapng
+known_hosts
+id_rsa*
+id_ed25519*
+
+# Private audit documentation
+PRIVATE-*
+Private-Audit-Notes/
+private/
+raw-evidence/
+unsanitized/
+
+# Local archives
+*.zip
